@@ -5,7 +5,7 @@ namespace Tyuiu.GilevaAP.Sprint6.Task0.V26.Test
     public sealed class DataServiceTest
     {
         [TestMethod]
-        public void Examplee()
+        public void Example()
         {
             DataService ds = new DataService();
             double res = ds.Calculate(3);
