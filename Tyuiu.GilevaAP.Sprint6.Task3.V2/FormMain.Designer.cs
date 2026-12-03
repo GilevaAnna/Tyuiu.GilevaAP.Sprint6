@@ -56,6 +56,7 @@
             textBoxUslovie_GAP.Location = new Point(16, 38);
             textBoxUslovie_GAP.Multiline = true;
             textBoxUslovie_GAP.Name = "textBoxUslovie_GAP";
+            textBoxUslovie_GAP.ReadOnly = true;
             textBoxUslovie_GAP.Size = new Size(258, 357);
             textBoxUslovie_GAP.TabIndex = 0;
             textBoxUslovie_GAP.Text = "Дана матрица 5 на 5 -12 -4 -20 5 -5             2 15 1 -20 7                15 -15 2 11 5           -19 -9 16 0 1              17 16 5 12 -8             замени четные числа в первой строке на 0.";
