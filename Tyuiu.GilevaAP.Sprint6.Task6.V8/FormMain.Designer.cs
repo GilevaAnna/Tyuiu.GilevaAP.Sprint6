@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormMain));
             buttonOpenFile_GAP = new Button();
             buttonDone_GAP = new Button();
@@ -39,6 +40,7 @@
             textBoxResult_GAP = new TextBox();
             buttonHelp_GAP = new Button();
             openFileDialogTask_GAP = new OpenFileDialog();
+            toolTip_GAP = new ToolTip(components);
             groupBoxUslovie_GAP.SuspendLayout();
             groupBoxOpen_GAP.SuspendLayout();
             groupBoxResult_GAP.SuspendLayout();
@@ -52,6 +54,7 @@
             buttonOpenFile_GAP.Name = "buttonOpenFile_GAP";
             buttonOpenFile_GAP.Size = new Size(137, 110);
             buttonOpenFile_GAP.TabIndex = 0;
+            toolTip_GAP.SetToolTip(buttonOpenFile_GAP, " Открыть файл. Выберите нужный файл для обработки");
             buttonOpenFile_GAP.UseVisualStyleBackColor = false;
             buttonOpenFile_GAP.Click += buttonOpenFile_GAP_Click;
             // 
@@ -63,6 +66,7 @@
             buttonDone_GAP.Name = "buttonDone_GAP";
             buttonDone_GAP.Size = new Size(135, 110);
             buttonDone_GAP.TabIndex = 1;
+            toolTip_GAP.SetToolTip(buttonDone_GAP, " Производит поиск в файле вхождений символов \"z\" и конкатенирует строки в которых находятся эти символы");
             buttonDone_GAP.UseVisualStyleBackColor = false;
             buttonDone_GAP.Click += buttonDone_GAP_Click;
             // 
@@ -131,12 +135,18 @@
             buttonHelp_GAP.Name = "buttonHelp_GAP";
             buttonHelp_GAP.Size = new Size(134, 110);
             buttonHelp_GAP.TabIndex = 4;
+            toolTip_GAP.SetToolTip(buttonHelp_GAP, "Информация о программе");
             buttonHelp_GAP.UseVisualStyleBackColor = false;
             buttonHelp_GAP.Click += buttonHelp_GAP_Click;
             // 
             // openFileDialogTask_GAP
             // 
             openFileDialogTask_GAP.FileName = "openFileDialogTask";
+            // 
+            // toolTip_GAP
+            // 
+            toolTip_GAP.ToolTipIcon = ToolTipIcon.Info;
+            toolTip_GAP.ToolTipTitle = " Подсказка";
             // 
             // FormMain
             // 
@@ -172,5 +182,6 @@
         private TextBox textBoxOpen_GAP;
         private TextBox textBoxResult_GAP;
         private OpenFileDialog openFileDialogTask_GAP;
+        private ToolTip toolTip_GAP;
     }
 }
